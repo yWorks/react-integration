@@ -1,0 +1,10 @@
+.overview {
+  position: absolute;
+  right: 16px;
+  bottom: 16px;
+  width: 200px;
+  height: 200px;
+  border: 1px solid #b8cad4;
+  background: rgba(255, 255, 255, 0.92);
+  box-shadow: 0 5px 15px rgba(22, 50, 79, 0.12);
+}

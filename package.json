@@ -1,0 +1,42 @@
+{
+  "allowScripts": {
+    "esbuild@0.28.2": true
+  },
+  "devDependencies": {
+    "@playwright/test": "^1.65.0",
+    "@types/node": "^26.6.6",
+    "@types/react": "^19.3.0",
+    "@types/react-dom": "^19.3.0",
+    "@typescript/native": "npm:typescript@^7.0.2",
+    "@vitejs/plugin-react": "^6.3.0",
+    "oxfmt": "^0.78.0",
+    "oxlint": "^1.93.0",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1",
+    "typescript": "npm:@typescript/typescript6@^6.0.2",
+    "vite": "^8.3.7"
+  },
+  "name": "yfiles-react-integration",
+  "private": true,
+  "scripts": {
+    "dev": "vite",
+    "dev:playwright": "vite --config vite.playwright.config.ts --host localhost",
+    "fmt": "oxfmt",
+    "lint": "oxlint",
+    "preview": "vite preview",
+    "test": "playwright test --project=chromium",
+    "test:cross-browser": "playwright test",
+    "test:debug": "playwright test --project=chromium --debug",
+    "test:headed": "playwright test --project=chromium --headed",
+    "test:repeat": "playwright test --project=chromium --repeat-each=3",
+    "test:run": "playwright test --project=chromium",
+    "typecheck:test": "tsc --noEmit -p tsconfig.playwright.json && tsc --noEmit -p tsconfig.test-types.json",
+    "validate": "npm run build --workspace core && npm run typecheck:test && npm run lint && npm run test:run"
+  },
+  "type": "module",
+  "version": "1.0.0",
+  "workspaces": [
+    "core",
+    "examples"
+  ]
+}

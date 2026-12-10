@@ -1,0 +1,42 @@
+.neighborhood-layout {
+  display: grid;
+  grid-template-columns: minmax(0, 1.35fr) minmax(0, 1fr);
+}
+.neighborhood-panel {
+  min-width: 0;
+}
+.neighborhood-panel + .neighborhood-panel {
+  border-left: 1px solid #d5e1e8;
+}
+.neighborhood-panel-heading {
+  padding: 16px 20px 13px;
+  border-bottom: 1px solid #e2ebf0;
+}
+.neighborhood-panel-heading h3 {
+  margin: 5px 0 0;
+  font-size: 16px;
+}
+.neighborhood-panel .graph-frame {
+  height: 430px;
+}
+.neighborhood-empty {
+  display: grid;
+  place-items: center;
+  height: 100%;
+  padding: 30px;
+  color: #557087;
+  text-align: center;
+}
+
+@media (max-width: 700px) {
+  .neighborhood-layout {
+    grid-template-columns: 1fr;
+  }
+  .neighborhood-panel + .neighborhood-panel {
+    border-top: 1px solid #d5e1e8;
+    border-left: 0;
+  }
+  .neighborhood-panel .graph-frame {
+    height: 390px;
+  }
+}

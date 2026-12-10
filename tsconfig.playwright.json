@@ -1,0 +1,14 @@
+{
+  "extends": "./tsconfig.json",
+  "compilerOptions": {
+    "noEmit": true,
+    "types": ["node"]
+  },
+  "include": [
+    "playwright.config.ts",
+    "vite.playwright.config.ts",
+    "core/tests/browser/**/*.ts",
+    "core/tests/browser/**/*.tsx",
+    "core/src/**/*.d.ts"
+  ]
+}

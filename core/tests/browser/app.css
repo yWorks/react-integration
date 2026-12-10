@@ -1,0 +1,23 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  min-width: 400px;
+  min-height: 480px;
+  font-family: Arial, sans-serif;
+}
+
+main {
+  padding: 16px;
+}
+
+button {
+  margin-bottom: 12px;
+}
+
+[data-testid='graph-host'] {
+  width: 640px;
+  height: 480px;
+}

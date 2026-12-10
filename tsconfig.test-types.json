@@ -1,0 +1,8 @@
+{
+  "extends": "./tsconfig.json",
+  "compilerOptions": {
+    "noEmit": true,
+    "types": []
+  },
+  "include": ["core/tests/types/public-api.types.ts", "core/src/styles.d.ts"]
+}

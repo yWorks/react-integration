@@ -1,0 +1,20 @@
+{
+  "nodes": [
+    { "id": "alert", "name": "Alert received" },
+    { "id": "triage", "name": "Triage impact" },
+    { "id": "incident", "name": "Create incident" },
+    { "id": "mitigate", "name": "Mitigate impact" },
+    { "id": "communicate", "name": "Update customers" },
+    { "id": "recover", "name": "Verify recovery" },
+    { "id": "review", "name": "Post-incident review" }
+  ],
+  "edges": [
+    { "source": "alert", "target": "triage" },
+    { "source": "triage", "target": "incident" },
+    { "source": "incident", "target": "mitigate" },
+    { "source": "incident", "target": "communicate" },
+    { "source": "mitigate", "target": "recover" },
+    { "source": "communicate", "target": "recover" },
+    { "source": "recover", "target": "review" }
+  ]
+}

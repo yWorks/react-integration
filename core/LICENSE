@@ -1,0 +1,27 @@
+This source code can be used as part of a yFiles for HTML application.
+https://www.yworks.com/yfileshtml
+Copyright (c) 2000-2026 by yWorks GmbH, Vor dem Kreuzberg 28,
+72070 Tübingen, Germany. All rights reserved.
+
+If you hold a valid yFiles for HTML license that covers your application, you
+may use, copy, and modify the source code covered by this notice to develop
+your own yFiles for HTML application. You may distribute that code and any
+modifications to it as incorporated into the production build of your
+application, including by serving the build to end users' browsers. Use and
+distribution of your application are subject to the applicable yFiles for HTML
+license agreement.
+
+Except as expressly permitted above, you may not redistribute the source code
+covered by this notice or any modified version of it, in source code or any
+other form, or create derivative works based on it.
+
+THIS SOFTWARE IS PROVIDED "AS IS" AND ANY EXPRESS OR IMPLIED
+WARRANTIES, INCLUDING, BUT NOT LIMITED TO, THE IMPLIED WARRANTIES OF
+MERCHANTABILITY AND FITNESS FOR A PARTICULAR PURPOSE ARE DISCLAIMED. IN
+NO EVENT SHALL yWorks BE LIABLE FOR ANY DIRECT, INDIRECT, INCIDENTAL,
+SPECIAL, EXEMPLARY, OR CONSEQUENTIAL DAMAGES (INCLUDING, BUT NOT LIMITED
+TO, PROCUREMENT OF SUBSTITUTE GOODS OR SERVICES; LOSS OF USE, DATA, OR
+PROFITS; OR BUSINESS INTERRUPTION) HOWEVER CAUSED AND ON ANY THEORY OF
+LIABILITY, WHETHER IN CONTRACT, STRICT LIABILITY, OR TORT (INCLUDING
+NEGLIGENCE OR OTHERWISE) ARISING IN ANY WAY OUT OF THE USE OF THIS
+SOFTWARE, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.

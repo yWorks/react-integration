@@ -1,0 +1,47 @@
+.floating-card,
+.popover-card {
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+  padding: 11px 14px;
+  border: 2px solid;
+  border-radius: 9px;
+  background: white;
+  box-shadow: 0 8px 22px rgba(22, 50, 79, 0.18);
+  color: #16324f;
+}
+.floating-card span,
+.popover-card span,
+.popover-card small {
+  color: #557087;
+  font-size: 12px;
+}
+.context-card button,
+.popover-card button {
+  margin-top: 5px;
+  padding: 6px 9px;
+  font-size: 12px;
+}
+
+.state-layout {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) 320px;
+}
+.state-layout .graph-frame {
+  min-width: 0;
+}
+.traffic-readout {
+  padding: 7px 10px;
+  border-radius: 7px;
+  background: #edf6fa;
+  color: #2878a8;
+  font-size: 12px;
+  font-weight: 700;
+  white-space: normal;
+}
+
+@media (max-width: 700px) {
+  .state-layout {
+    grid-template-columns: 1fr;
+  }
+}
